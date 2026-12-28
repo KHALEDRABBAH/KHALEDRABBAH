@@ -2,13 +2,14 @@
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**Medical-Image-Classification**](https://github.com/KHALEDRABBAH/Medical-Image-Classification) | HAM10000 skin-lesion classification on 10,015 images / 7 classes. Benchmarks VGG16, CNN+PCA (256→36 features) and a Hybrid CNN-Transformer. **78.98%** accuracy with tuned Random Forest (academic study, not clinical validation). | Python, TensorFlow, scikit-learn, XGBoost |
-| [**ai-job-matcher**](https://github.com/KHALEDRABBAH/ai-job-matcher) | FastAPI service that parses PDF/DOCX CVs, pulls Wuzzuf listings, ranks them with `all-MiniLM-L6-v2` embeddings and reports matched/missing skills. | Python, FastAPI, Sentence-Transformers |
-| [**battana-converter**](https://github.com/KHALEDRABBAH/battana-converter) | Live Arabic/English PDF → Word converter preserving RTL/LTR layout and tables; up to 50 MB / 600 pages. | JavaScript, Vercel Functions & Blob |
-| [**windows-pc-doctor**](https://github.com/KHALEDRABBAH/windows-pc-doctor) | 7-phase, read-only Windows diagnostics **AI agent skill** with 5 PowerShell audit scripts, multi-agent installer and zero-PII validation suite. | PowerShell, Agent Skills, CI |
+| [**New Galácticos**](https://github.com/MMNT-ai/New-Galacticos) ⭐ | End-to-end football intelligence platform: tactical ML/DL scouting, broadcast computer vision, and a bilingual AI scouting agency (FastAPI + Next.js, 31 endpoints, local RAG). | PyTorch, FastAPI, Next.js, LiteLLM |
+| [**Medical-Image-Classification**](https://github.com/KHALEDRABBAH/Medical-Image-Classification) | HAM10000 skin-lesion classification on 10,015 images / 7 classes. Compares VGG16, CNN+PCA and a Hybrid CNN-Transformer. **78.98%** accuracy with tuned Random Forest (academic study, not clinical validation). | Python, TensorFlow, scikit-learn, XGBoost |
+| [**ANIMUSVAULT**](https://github.com/KHALEDRABBAH/ANIMUSVAULT) | Windows download & media-extraction manager with a Manifest V3 browser extension: segmented HTTP engine, yt-dlp, aria2 torrents, Fluent UI, 220 passing tests. | Python, PySide6, yt-dlp, aria2 |
+| [**battana-converter**](https://github.com/KHALEDRABBAH/battana-converter) | Live Arabic/English PDF → Word converter that preserves RTL/LTR layouts and tables; up to 50 MB / 600 pages. | JavaScript, Vercel Functions & Blob |
 | [**US-Unemployment-Dashboard**](https://github.com/KHALEDRABBAH/US-Unemployment-Dashboard) | "Beyond Jobless": 15M+ BLS/Census records across 50 states. DEPI Top Project Nominee & 2nd place in Data Analytics. | Power BI, DAX, Power Query |
-| [**MUC-hospital-system**](https://github.com/KHALEDRABBAH/MUC-hospital-system) | Hospital management system led by me (5-member team): Admin/Doctor/Patient portals, bilingual AR/EN UI, CSRF protection, Bcrypt. | PHP 8, PDO, MySQL, JS |
-| [**universal-windows-cleanup**](https://github.com/KHALEDRABBAH/universal-windows-cleanup) | Single-file, portable and conservative Windows 10/11 cleanup utility. | Batch |
+| [**NFS-2012-Add-New-Cars**](https://github.com/KHALEDRABBAH/NFS-2012-Add-New-Cars) | Reverse-engineered mod adding 6 add-on cars to NFS Most Wanted (2012) with zero replacement, plus a C runtime patch raising the Jackspot cap from 185 to 286. | C, Python, reverse engineering |
+
+> More: [ai-job-matcher](https://github.com/KHALEDRABBAH/ai-job-matcher) (semantic CV-to-job API) · [windows-pc-doctor](https://github.com/KHALEDRABBAH/windows-pc-doctor) (AI agent diagnostics skill) · [MUC-hospital-system](https://github.com/KHALEDRABBAH/MUC-hospital-system)
 
 ## 🏆 Highlights
 
