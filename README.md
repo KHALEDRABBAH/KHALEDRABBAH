@@ -1,3 +1,49 @@
+<div align="center">
+
+# Hi, I'm Khaled Rabbah 👋
+
+### AI / Machine Learning & Computer Vision Engineer-in-the-making
+
+Computer Engineering student at **May University in Cairo** — **GPA 3.81/4.00 (1st in Cohort)**
+Top **80 of 10,000+** NTI Machine Learning trainees (98.5%) · DEPI ML Engineer track
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-khaled--rabbah-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/khaled-rabbah)
+[![Email](https://img.shields.io/badge/Email-1khaledrabbah@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:1khaledrabbah@gmail.com)
+[![CV](https://img.shields.io/badge/Download-CV-111827?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://drive.google.com/file/d/1WQD4Wkb7qMe_PQnJtipcMiEM7oo_jGMe/view)
+
+</div>
+
+---
+
+## 🧭 About me
+
+I build applied **machine learning, computer vision and NLP** systems — from hybrid CNN-Transformer medical-imaging research to semantic-search APIs and AI automation workflows. I like turning models into things people can actually use: APIs, web apps and agent tools.
+
+- 🎓 B.Eng. Computer Engineering — May University in Cairo (2024 – 2028)
+- 🧪 Currently: **ML Engineer Intern @ DEPI (MCIT National AI Track)**
+- 🌍 Based in Egypt · Arabic (native) · English (professional)
+- 📫 Open to **AI/ML, Computer Vision, Data & Automation internships**
+
+## 🛠️ Tech stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+**Focus areas:** CNNs & Transfer Learning (VGG16, ResNet, MobileNet, YOLO) · Hybrid CNN-Transformers · Sentence-Transformers / semantic search · Model evaluation · Data analytics & BI · RPA & LLM automation
+
 ## 🚀 Featured projects
 
 | Project | What it does | Stack |
@@ -29,15 +75,6 @@
 - Build with AI Masr (2026)
 
 📂 [All certificates & CV on Google Drive](https://drive.google.com/drive/folders/1qBCh2uonmftRSzeFVNk9y2XkHK2KUn8G)
-
-## 📊 GitHub stats
-
-<div align="center">
-
-![Stats](https://github-readme-stats.vercel.app/api?username=KHALEDRABBAH&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=KHALEDRABBAH&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
 
 ---
 
